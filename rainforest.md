@@ -32,6 +32,6 @@ Scikit-Image tutorial
 YouTube - working with image files tutorials many
 My Example using "os.walk" "glob" "loop" "Path" from Python "pathlib.py"
 
-### S6) Summary and Findings/Results  
+### S6) Summary and Findings    
 
 ### S7) Further Research Directions  
