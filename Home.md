@@ -22,8 +22,9 @@ Screenshot of Planet Explorer (basemap?)
 Data Python API info
 Tutorial Youtube and Github, clone just tutorial to this repo.
 
- * Getting json file from **geojson.io** website - with an interactive selection feature. 
+ * Getting json file from **geojson.io** website - with an interactive selection feature.  
    See: https://github.com/JennEYoon/geo-ml/blob/main/rainforest/planet-api-tut2018/mynotes_planet_api_tutorial.md  
+
    Example image: <img src="https://github.com/JennEYoon/geo-ml/blob/main/rainforest/planet-api-tut2018/geojason.io_manaus.png" alt="geojson.io example" > 
 
 ### S5) Related Tutorials, Python Libraries  
