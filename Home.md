@@ -3,5 +3,5 @@
  * For Amazon Rainforest project wiki: See link  
     * https://github.com/JennEYoon/geo-ml/wiki/rainforest
 
- * For Geosnap project wiki: See link 
-    * to add  
+ * For Geosnap-Maryland project wiki: See link 
+    * https://github.com/JennEYoon/geo-ml/wiki/geosnap  
