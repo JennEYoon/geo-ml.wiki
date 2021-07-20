@@ -1,5 +1,6 @@
 
-Welcome to the Amazon Rainforest Project wiki!
+# Welcome to the Amazon Rainforest Project wiki!
+> https://github.com/JennEYoon/geo-ml/wiki
 
 This space will be used to lay out the roadmap of project development, coordinate with collaborators, and communicate with external readers.
 
