@@ -1,4 +1,3 @@
-# Welcome to the Amazon Rainforest project wiki  
 ## Welcome to the Amazon Rainforest Project wiki!
 > https://github.com/JennEYoon/geo-ml/wiki
 
