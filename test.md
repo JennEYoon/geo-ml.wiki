@@ -1,5 +1,10 @@
 # Testing wiki, SSH login  
 
-Copied Clone SSH address from github for root repo, then edit with ".wiki".
-Worked!
-Downloaded wiki, cloned. 
+Copied Clone SSH address from github for root repo, then edit with ".wiki".  
+Worked!  
+Downloaded wiki, cloned.  
+---  
+Git push worked!  Without asking me for user name and password.
+git@github.com:JennEYoon/geo-ml.wiki.git  (edited with .wiki at the end)  
+
+ 
