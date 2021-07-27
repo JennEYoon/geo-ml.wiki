@@ -1,5 +1,7 @@
 ## Welcome to the Amazon Rainforest Project wiki!  
 > https://github.com/JennEYoon/geo-ml/wiki/rainforest  
+
+> local clone, to use SSH instead of URL (requires username and password:  
 > ```git clone git@github.com:JennEYoon/geo-ml.wiki.git```
 
 This space is used to lay out the roadmap of project development, coordinate with collaborators, and communicate with external users.
