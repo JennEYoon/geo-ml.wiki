@@ -8,7 +8,7 @@ This space is used to lay out the roadmap of project development, coordinate wit
 
 ### S1) Project Overview  
 Problem statement
-Planet Labs - data free during 2019 - 2022 period, Amazon Rainforest.
+Planet Labs - data free during 2019 - September 2023 period, Amazon Rainforest.
 
 Link to videos on Amazon Deforestation
 
